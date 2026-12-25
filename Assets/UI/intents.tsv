@@ -1,0 +1,355 @@
+# Обучающие примеры для мини-ИИ Аэро: <намерение><TAB><фраза>
+# Чем больше вариантов формулировок — тем лучше бот понимает вопросы.
+greeting	привет
+greeting	привет аэро
+greeting	здравствуй
+greeting	здравствуйте
+greeting	хай
+greeting	добрый день
+greeting	доброе утро
+greeting	добрый вечер
+greeting	привет как дела
+greeting	приветствую
+greeting	ку
+greeting	hello
+greeting	салют
+greeting	приветик
+greeting	здравствуй аэро
+thanks	спасибо
+thanks	спасибо большое
+thanks	благодарю
+thanks	спс
+thanks	пасибо
+thanks	сяп
+thanks	спасибо за помощь
+thanks	спасибо за ответ
+thanks	благодарствую
+thanks	очень помог
+thanks	выручил
+thanks	круто спасибо
+thanks	thanks
+thanks	большое спасибо тебе
+thanks	спасибо что подсказал
+bye	пока
+bye	до свидания
+bye	досвидос
+bye	до встречи
+bye	прощай
+bye	бывай
+bye	всего доброго
+bye	увидимся
+bye	bye
+bye	покеда
+bye	мне пора
+bye	давай пока
+bye	ну пока
+who_are_you	кто ты
+who_are_you	ты кто
+who_are_you	что ты такое
+who_are_you	что ты за существо
+who_are_you	как тебя зовут
+who_are_you	твое имя
+who_are_you	ты кто такой
+who_are_you	расскажи о себе
+who_are_you	кто такой аэро
+who_are_you	что такое аэро
+who_are_you	ты бот
+who_are_you	ты искусственный интеллект
+who_are_you	ты человек
+who_are_you	ты маскот
+who_are_you	почему ты куб
+who_are_you	из чего ты сделан
+who_are_you	ты стеклянный
+who_are_you	кто тебя создал
+help	помощь
+help	помоги
+help	что ты умеешь
+help	чем можешь помочь
+help	какие у тебя команды
+help	хелп
+help	help
+help	подсказка
+help	что спросить
+help	команды
+help	как тобой пользоваться
+help	что ты можешь
+help	какие есть команды
+help	список команд
+about_launcher	что такое aerolauncher
+about_launcher	что такое аеролаунчер
+about_launcher	расскажи про лаунчер
+about_launcher	расскажи о лаунчере
+about_launcher	что за лаунчер
+about_launcher	про лаунчер
+about_launcher	о лаунчере
+about_launcher	аеролаунчер это что
+about_launcher	опиши лаунчер
+about_launcher	чем хорош лаунчер
+about_launcher	что умеет лаунчер
+about_launcher	какие функции есть в лаунчере
+about_launcher	что есть в лаунчере
+about_launcher	что за программа аеролаунчер
+about_launcher	расскажи что это за лаунчер
+versions	версии
+versions	версия
+versions	как скачать версию
+versions	как выбрать версию
+versions	где версии
+versions	скачать майнкрафт версию
+versions	какие версии есть
+versions	список версий
+versions	новые версии
+versions	поддерживается ли fabric
+versions	fabric
+versions	релизная версия
+versions	как поставить версию
+versions	выбор версии
+versions	версии игры
+versions	версия minecraft
+versions	хочу скачать версию
+versions	какая версия последняя
+versions	где найти версию
+versions	нужна версия
+mods	моды
+mods	мод
+mods	как установить мод
+mods	где моды
+mods	моды майнкрафт
+mods	как поставить мод
+mods	modrinth
+mods	модринт
+mods	установка модов
+mods	каталог модов
+mods	какие моды есть
+mods	скачать мод
+mods	моды для fabric
+mods	как добавить мод
+mods	мод не работает
+mods	поставить мод на версию
+mods	есть ли моды
+mods	моды поддерживаются
+skins	скины
+skins	скин
+skins	как поставить скин
+skins	как поменять скин
+skins	загрузить скин
+skins	скин по нику
+skins	где скины
+skins	мой скин
+skins	скин майнкрафт
+skins	поиск скина
+skins	аватарка
+skins	как сменить скин
+skins	скины minecraft
+skins	поставить скин на игрока
+skins	аватарка в чате
+skins	как загрузить свой скин
+skins	скин пнг
+skins	найти скин по нику
+builds	сборки
+builds	сборка
+builds	как сделать сборку
+builds	создать сборку
+builds	профили сборок
+builds	сборка модов
+builds	собрать сборку
+builds	где сборки
+builds	мои сборки
+builds	сборка под версию
+builds	сборки лаунчера
+builds	что такое сборка
+builds	сборка не запускается
+builds	как создать сборку модов
+builds	нужна сборка
+accounts	аккаунт
+accounts	аккаунты
+accounts	как войти в аккаунт
+accounts	вход по лицензии
+accounts	лицензия
+accounts	войти по лицензии
+accounts	как залогиниться
+accounts	регистрация
+accounts	создать аккаунт
+accounts	мой аккаунт
+accounts	сменить аккаунт
+accounts	вход в аккаунт
+accounts	аккаунт майнкрафт
+accounts	лицензионный аккаунт
+accounts	без лицензии
+accounts	как войти через лицензию
+accounts	нужен ли аккаунт
+accounts	войти в игру
+chat	чат
+chat	как написать игроку
+chat	переписка
+chat	переписки
+chat	сообщение
+chat	избранное
+chat	как отправить сообщение
+chat	как отправить файл
+chat	отправить фото
+chat	отправить видео
+chat	отправить вложение
+chat	как добавить в чат
+chat	личные сообщения
+chat	чат в лаунчере
+chat	как играть с другом
+chat	файлы в чате
+chat	скачать файл из чата
+chat	как открыть вложение
+chat	открыть фото в чате
+chat	чат с друзьями
+chat	как переписываться
+chat	пришли файл
+news	новости
+news	новость
+news	где новости
+news	что нового
+news	лента новостей
+news	анонсы
+news	новости разработчика
+news	прочитать новости
+news	что происходит в лаунчере
+news	последние новости
+news	новости лаунчера
+settings	настройки
+settings	настройки лаунчера
+settings	как изменить настройки
+settings	озу
+settings	память
+settings	сколько памяти дать
+settings	java
+settings	путь к java
+settings	jvm
+settings	аргументы jvm
+settings	папка игры
+settings	где папка игры
+settings	как поменять озу
+settings	выделить память
+settings	настройка памяти
+settings	изменить jvm аргументы
+settings	где java
+settings	как настроить память
+settings	где настройки
+settings	поставить больше озу
+update	обновление
+update	обновления
+update	как обновить лаунчер
+update	автообновление
+update	лаунчер обновляется сам
+update	новая версия лаунчера
+update	апдейт
+update	update
+update	вышло обновление
+update	проверить обновления
+update	как получить обновление
+update	лаунчер просит обновление
+update	обновить лаунчер
+ctrl_k	ctrl+k
+ctrl_k	ctrl k
+ctrl_k	ctrl + k
+ctrl_k	палитра
+ctrl_k	быстрая палитра
+ctrl_k	горячие клавиши
+ctrl_k	какие горячие клавиши
+ctrl_k	быстрая команда
+ctrl_k	поиск команд
+ctrl_k	как быстро переключить вкладку
+ctrl_k	палитра команд
+admin	админка
+admin	админ панель
+admin	aeroadmin
+admin	админка лаунчера
+admin	как опубликовать новость
+admin	как добавить новость в лаунчер
+admin	администрирование лаунчера
+admin	панель администратора
+admin	как выложить обновление
+admin	aeroadmin что это
+admin	как выложить новость
+performance	тормозит
+performance	лагает игра
+performance	лаги
+performance	низкий fps
+performance	игра тормозит
+performance	как ускорить игру
+performance	производительность
+performance	увеличить fps
+performance	игра тормозит что делать
+performance	медленно работает
+performance	фпс маленький
+performance	как повысить фпс
+launch_problem	не запускается
+launch_problem	игра не запускается
+launch_problem	не могу запустить
+launch_problem	ошибка запуска
+launch_problem	вылетает игра
+launch_problem	вылетает
+launch_problem	что делать если не запускается
+launch_problem	не стартует
+launch_problem	ошибка при запуске
+launch_problem	как запустить игру
+launch_problem	ничего не происходит при запуске
+launch_problem	креш
+launch_problem	краш
+launch_problem	лаунчер не запускает игру
+launch_problem	игра вылетает при запуске
+compliment	ты крутой
+compliment	молодец
+compliment	какой ты классный
+compliment	ты лучший
+compliment	ты супер
+compliment	круто
+compliment	обожаю тебя
+compliment	ты милый
+compliment	классный бот
+compliment	хороший бот
+compliment	мне нравится
+compliment	ты умный
+compliment	прекрасно
+compliment	ты мне нравишься
+compliment	хорошо отвечаешь
+get_launcher	где скачать лаунчер
+get_launcher	как скачать лаунчер
+get_launcher	как установить лаунчер
+get_launcher	скачать aerolauncher
+get_launcher	установка лаунчера
+get_launcher	откуда скачать лаунчер
+get_launcher	где взять лаунчер
+get_launcher	как получить лаунчер
+get_launcher	ссылка на скачивание лаунчера
+get_launcher	установить лаунчер
+get_launcher	где найти лаунчер
+get_launcher	как поставить лаунчер
+skins	где скачать скин
+skins	скачать скин
+skins	как скачать скин
+skins	скачать скин по нику
+skins	скачать бесплатный скин
+skins	как скачать скин по нику
+chat	как скачать файл
+chat	скачать файл
+chat	как скачать файл из чата
+chat	скачать вложение
+chat	как открыть файл
+chat	открыть файл из чата
+chat	как открыть фото
+chat	как скачать фото из чата
+chat	как сохранить файл из чата
+chat	куда сохраняются файлы
+chat	открыть вложение из чата
+how_are_you	как ты
+how_are_you	как дела
+how_are_you	как настроение
+how_are_you	как сам
+how_are_you	как жизнь
+how_are_you	как поживаешь
+how_are_you	как оно
+how_are_you	как дела у тебя
+how_are_you	как дела аэро
+how_are_you	как ты сам
+how_are_you	что как жизнь
+how_are_you	как твое здоровье
+how_are_you	ты как
+how_are_you	все хорошо
+how_are_you	как ты там

@@ -1,0 +1,15 @@
+# Сборка
+dist/
+
+# Локальные данные лаунчера (не коммитим)
+Logs/
+config.json
+config.json.bak
+chat-*.json
+chat-settings.json
+chat-files/
+update.json
+update-history.json
+*.log
+*.bak
+*.part.*
